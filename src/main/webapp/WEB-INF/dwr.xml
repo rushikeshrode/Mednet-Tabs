@@ -1,0 +1,19 @@
+<!DOCTYPE dwr PUBLIC
+        "-//GetAhead Limited//DTD Direct Web Remoting 3.0//EN"
+        "http://directwebremoting.org/schema/dwr30.dtd">
+
+<dwr>
+    <allow>
+
+        <!-- expose DAO or Service -->
+        <!--  Java obj of PrefixDaoImpl will be avl as PrefixService in JS usage    -->
+        <create creator="new" javascript="PrefixService">
+            <param name="class" value="com.rush.dao.PrefixDaoImpl"/>
+        </create>
+
+        <!-- Class level conversion    -->
+        <convert converter="bean" match="com.rush.entity.Prefix"/>
+
+    </allow>
+</dwr>
+
